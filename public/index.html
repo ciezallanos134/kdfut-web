@@ -2595,6 +2595,22 @@ html[data-perf=ahorro] .kdspot,html[data-perf=ahorro] .kdcf{display:none}
 .jov .jscw.c3v{aspect-ratio:16/9;margin-bottom:10px}.jov .jscw.c3w .jsc,.jov .jscw.c3l .jsc{opacity:0}.jov .jscw.c3w{background:linear-gradient(120deg,#0d1117 30%,#1a202c 50%,#0d1117 70%) 0 0/300% 100%;animation:c3sh 1.4s linear infinite}.jov .jscw.c3w:before,.jov .jscw.c3w:after,.jov .jscw.c3l:before,.jov .jscw.c3l:after{animation:none!important;transform:none;height:0}.jactv.c3on .jactg{display:none}@media(max-height:440px){.jov .jscw.c3v{aspect-ratio:auto;height:128px}.jov .jactv .jscw .jsc{height:128px;aspect-ratio:auto}}
 .c3sk{position:absolute;right:14px;top:14px;z-index:4;display:flex;gap:8px}
 @media(max-height:480px){.ctsc{max-height:none;overflow:visible}}@media(max-width:560px){.ctopt{grid-template-columns:1fr}.ctbig b{font-size:16px}.mkt .ctit{grid-template-columns:38px minmax(0,1fr)}}
+/* continentes y países */
+.contb{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px;margin:0 0 10px}
+.contb button{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:12px;border:1px solid var(--ln);background:var(--pn2,#1b1d23);color:inherit;font:inherit;text-align:left;cursor:pointer;min-width:0;transition:border-color .15s,background .15s}
+.contb button:hover{border-color:#ffffff40}.contb button.on{border-color:#4aa3ff;background:#4aa3ff1c;box-shadow:0 0 0 1px #4aa3ff66}
+.contb i,.contp i{font-style:normal;font-size:20px;line-height:1;flex:none}.contb span,.contp span{min-width:0;flex:1}
+.contb b{display:block;font-size:13.5px;line-height:1.15;overflow-wrap:anywhere}.contb small{display:block;font-size:11px;color:var(--mu);line-height:1.2;margin-top:2px}
+.contp{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:8px;margin:0 0 10px;animation:contIn .18s ease-out}
+@keyframes contIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.contp button{display:flex;align-items:center;gap:9px;padding:10px 11px;border-radius:11px;border:1px solid var(--ln);background:#ffffff08;color:inherit;font:inherit;text-align:left;cursor:pointer;min-width:0}
+.contp button:hover{border-color:#ffffff40;background:#ffffff10}.contp button.on{background:#f2f3f5;color:#15161b;border-color:#f2f3f5}
+.contp b{display:block;font-size:13.5px;line-height:1.15;overflow-wrap:anywhere}.contp small{display:block;font-size:11px;color:var(--mu);line-height:1.2;margin-top:2px}.contp button.on small{color:#4c515c}.contp .nl i{opacity:.75}
+.contp.mini{display:flex;flex-wrap:wrap;gap:6px}.contp.mini button{padding:6px 10px;border-radius:999px;gap:6px}.contp.mini i{font-size:15px}.contp.mini small{display:none}.contp.mini b{font-size:13px;white-space:nowrap}
+.contn{margin:0 0 6px!important}.contsoon{margin:0 0 6px}.contcl{display:flex;flex-wrap:wrap;gap:6px}.contcl span{display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 6px;border:1px solid var(--ln);border-radius:999px;background:#ffffff08}.contcl small{font-size:12px}
+h3+.contb,div+.contb{margin-top:4px}
+.jwiz .contb{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.jwiz .contb button{grid-column:span 2}.jwiz .contb button:nth-child(4),.jwiz .contb button:nth-child(5){grid-column:span 3}
+@media(max-width:560px){.contb{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.contb button{grid-column:span 2}.contb button:nth-child(4):nth-last-child(2),.contb button:nth-child(5):last-child{grid-column:span 3}.contb button{flex-direction:column;align-items:flex-start;gap:4px;padding:8px 9px}.contb b{font-size:12.5px}.contb i{font-size:17px}.contp{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.contp button{padding:9px}.contp.mini button{padding:6px 9px}}
 </style>
 <div id="root"><div style="padding:40px;font-family:Barlow;color:#9b9ea9">Cargando KdFut…</div></div>
 <div id="modal"></div>
