@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<link rel="preload" href="juego.js?v=22592be91f" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="juego.js?v=7f0f14121d" as="fetch" crossorigin="anonymous">
 <!-- KdFut © 2026. Todos los derechos reservados. Prohibido copiar, modificar o redistribuir este juego sin permiso por escrito. -->
 <meta name="pdt-publica" content="1">
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b0d14">
 <link rel="icon" href="iconos/icono-192.png"><link rel="apple-touch-icon" href="iconos/icono-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="KdFut"><meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta property="og:title" content="KdFut"><meta property="og:description" content="Sé el DT. O sé el 10. Simulador de carrera de fútbol, gratis."><meta property="og:image" content="iconos/portada.png"><meta property="og:type" content="website">
+<meta property="og:title" content="KdFut"><meta property="og:description" content="Sé el DT. O sé el 10. Simulador de carrera de fútbol, gratis."><meta property="og:url" content="https://jugar.kdfut.workers.dev/"><meta property="og:image" content="https://jugar.kdfut.workers.dev/iconos/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="es_PE"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website">
 <style>html{background:#070910}</style>
 <script>
 /* PANTALLA: el juego se ve del mismo tamaño en cualquier monitor. La referencia es 1920 × 1080 al 100 %.
@@ -2715,6 +2715,11 @@ h3+.contb,div+.contb{margin-top:4px}
 .top .disb,.top .sndb,.jcoin .disb,.jhd .sndb{min-width:44px;min-height:44px;padding:0 10px;margin:0;display:inline-grid;place-items:center;font-size:21px;border-radius:12px;border-color:#ffffff26}
 .top .disg,.jcoin .disg{display:inline-flex;gap:6px;margin:0}
 @media(max-width:860px){.hsnd{top:10px;right:10px;gap:7px}.hsnd .disg{gap:7px}.hsnd .disb,.hsnd .sndb{min-width:44px;min-height:44px;padding:0;justify-content:center;font-size:21px;border-radius:12px}.hsnd .disb:after,.hsnd .sndb:after{content:none!important}.top .disb,.top .sndb,.jcoin .disb,.jhd .sndb{min-width:38px;min-height:38px;padding:0 7px;font-size:18px}}
+@media(max-width:600px){.md .kv,.card .kv{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.tpos :is(th,td):is(:nth-child(4),:nth-child(5),:nth-child(6),:nth-child(7),:nth-child(8)){display:none}.tplt :is(th,td):is(:nth-child(1),:nth-child(5)){display:none}.tpos,.tplt{width:100%}.scroll table :is(th,td){padding-left:5px;padding-right:5px}.scroll td select{max-width:122px}.scroll td .btn.sm{padding-left:9px;padding-right:9px}.side .sec{scroll-padding:0 12px}}@media(max-width:640px){.mk2b.mk2b{gap:15px}.mk2b.mk2b button{font-size:15px;gap:5px}}
+/* venta rápida */
+.btn.qs{border-color:#b98a1f;color:#ffd97a;background:#2a220f}.btn.qs:hover{background:#3a2f13}
+.qsm{max-width:620px}.qsh{display:flex;align-items:center;gap:14px}.qsh h2{margin:2px 0;font-size:24px;line-height:1.1;overflow-wrap:anywhere}.qsp{margin:12px 0;font-size:16px;line-height:1.4}.qsl{display:grid;gap:8px}.qso{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;border:1px solid var(--ln);background:var(--pn2)}.qso.top{border-color:#b98a1f;background:#2a220f}.qso svg,.qso img{flex:none}.qso>div:nth-of-type(1){flex:1;min-width:0}.qso b{display:block;font-size:16.5px;line-height:1.2}.qso small{display:block;color:var(--mu);font-size:13px;margin-top:2px}.qsn{text-align:right;white-space:nowrap}.qso .btn{flex:none;min-height:44px}
+@media(max-width:560px){.qso{flex-wrap:wrap}.qso .btn{flex:1 1 100%}.qsh h2{font-size:21px}}
 </style>
 <style id="srcss">
 @media(min-width:861px){.ggol>:nth-child(3){grid-column:2}html.srw .ggol{grid-template-columns:repeat(3,minmax(0,1fr))}html.srw .ggol>:nth-child(3){grid-column:auto}}
@@ -2778,7 +2783,7 @@ html.srw #modal .md{width:min(760px,100%)}html.srw #modal .md.wide{width:min(106
 
 
 
-<script>window.KDV="22592be91f";(function(){var U="juego.js?v="+KDV,N=3361849,C=window.CARGA;function pon(){var s=document.createElement("script");s.src=U;document.body.appendChild(s)}if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.ReadableStream)return pon();if(C){C.real();C.a(4,"Bajando el juego…")}fetch(U).then(function(r){if(!r.ok||!r.body)throw 0;var g=r.body.getReader(),n=0;return g.read().then(function f(x){if(x.done)return;n+=x.value.length;if(C)C.a(4+Math.min(1,n/N)*58);return g.read().then(f)})}).then(function(){if(C)C.a(64,"Armando los planteles…");try{if(!(navigator.connection&&navigator.connection.saveData))fetch("cine3d.js?v="+KDV).catch(function(){})}catch(e){}setTimeout(pon,30)}).catch(pon)})()</script>
+<script>window.KDV="7f0f14121d";(function(){var U="juego.js?v="+KDV,N=3385314,C=window.CARGA;function pon(){var s=document.createElement("script");s.src=U;document.body.appendChild(s)}if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.ReadableStream)return pon();if(C){C.real();C.a(4,"Bajando el juego…")}fetch(U).then(function(r){if(!r.ok||!r.body)throw 0;var g=r.body.getReader(),n=0;return g.read().then(function f(x){if(x.done)return;n+=x.value.length;if(C)C.a(4+Math.min(1,n/N)*58);return g.read().then(f)})}).then(function(){if(C)C.a(64,"Armando los planteles…");try{if(!(navigator.connection&&navigator.connection.saveData))fetch("cine3d.js?v="+KDV).catch(function(){})}catch(e){}setTimeout(pon,30)}).catch(pon)})()</script>
 <script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>
