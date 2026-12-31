@@ -1,5 +1,5 @@
 // guarda el juego en el equipo para que abra sin internet; con internet siempre busca la versión nueva
-const N = '7f0f14121d', V = 'kdfut-' + N, F = ['./', 'index.html', 'juego.js?v=' + N, 'cine3d.js?v=' + N, 'manifest.webmanifest', 'iconos/icono-192.png', 'iconos/icono-512.png'];
+const N = 'f6d2c409ee', V = 'kdfut-' + N, F = ['./', 'index.html', 'juego.js?v=' + N, 'cine3d.js?v=' + N, 'manifest.webmanifest', 'iconos/icono-192.png', 'iconos/icono-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(F)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('kdfut-') && x !== V && x !== 'kdfut-musica2').map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
