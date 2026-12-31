@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<link rel="preload" href="juego.js?v=a756443ff5" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="juego.js?v=444337e1bb" as="fetch" crossorigin="anonymous">
 <!-- KdFut © 2026. Todos los derechos reservados. Prohibido copiar, modificar o redistribuir este juego sin permiso por escrito. -->
 <meta name="pdt-publica" content="1">
 <meta charset="utf-8">
@@ -489,15 +489,15 @@ html.msua .hcr,html.msua .hflash{animation:none}
 <div id="carga" role="status" aria-label="Cargando KdFut"><div class="cg"></div><div class="cf a"></div><div class="cf b"></div><div class="cc"><div class="cl" aria-hidden="true"><em>Kd</em><span>FUT</span></div><div class="cb"><i></i><b><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M12 7.2l4.4 3.2-1.7 5.2H9.3L7.6 10.4z" fill="#14161d"/><path d="M12 1v6.2M16.4 10.4l6-2M14.7 15.6l3.7 5M9.3 15.6l-3.7 5M7.6 10.4l-6-2" stroke="#14161d" stroke-width="1.5"/></svg></b></div><div class="cn">2%</div><div class="ct">Abriendo el estadio…</div><p class="cd"></p><button type="button">Entrar ya</button></div></div>
 <script>
 window.CARGA = (() => {
-  const E = document.getElementById('carga'), q = s => E.querySelector(s), n = q('.cn'), t = q('.ct'), d = q('.cd'), b = q('button'), T0 = Date.now(); let m = 2, p = 2, fin = 0, real = 0, modo = '';
+  const E = document.getElementById('carga'), q = s => E.querySelector(s), n = q('.cn'), t = q('.ct'), d = q('.cd'), b = q('button'), T0 = Date.now(); let m = 2, fin = 0, real = 0, modo = '';
   const T = ['Con las flechas ← y → del teclado pasas de una parte a otra en cada sección.', 'Cambiar mucho la formación baja la familiaridad del equipo.', 'En 🎨 Diseño cambias los colores, las camisetas y el tamaño del juego.', 'Clic derecho sobre un jugador abre un menú rápido. En el celular, mantenlo presionado.', 'En el modo Jugador, tu familia y tus amigos también cambian cómo rindes.', 'Tu partida se guarda sola en este navegador.', 'Con ADELANTAR simulas varias semanas de una sola vez.', 'Cumple un desafío en tu primera temporada y ganas el logro «Retador».', 'Puedes dirigir en 32 ligas de 21 países, desde Perú hasta Turquía.']; let i = Math.floor(Math.random() * T.length);
-  const tip = () => { d.textContent = T[i++ % T.length]; }, pon = v => { if (v > m) { m = Math.min(100, v); E.style.setProperty('--p', m / 100); } }; tip();
-  const I = [setInterval(tip, 4200), setInterval(() => { if (!real && m < 60) pon(m + (60 - m) * .02); if (p < m) { p = Math.min(m, p + Math.max(.6, (m - p) * .2)); n.textContent = Math.round(p) + '%'; } }, 60)];
+  const tip = () => { d.textContent = T[i++ % T.length]; }, pon = v => { if (v > m) { m = Math.min(100, v); E.style.setProperty('--p', m / 100); n.textContent = Math.round(m) + '%'; } }; tip();
+  const I = [setInterval(tip, 4200), setInterval(() => { if (!real && m < 60) pon(m + (60 - m) * .02); }, 60)];
   b.onclick = () => { if (modo === 'mal') location.reload(); else C.listo(); };
   const C = { a(v, x) { if (fin) return; pon(v); if (x) t.textContent = x; }, real() { real = 1; }, fuera: () => !!fin,
     puede() { real = 1; setTimeout(() => { if (!fin && modo !== 'mal') b.classList.add('on'); }, Math.max(1500, 5000 - (Date.now() - T0))); },
     mal(x) { if (fin) return; modo = 'mal'; t.textContent = x || 'No se pudo cargar el juego. Revisa tu internet.'; b.textContent = 'Reintentar'; b.classList.add('on'); },
-    listo() { if (fin) return; fin = 1; m = p = 100; E.style.setProperty('--p', 1); n.textContent = '100%'; t.textContent = '¡A jugar!'; setTimeout(() => { E.classList.add('fuera'); setTimeout(() => { I.forEach(clearInterval); E.remove(); }, 500); }, 240); } };
+    listo() { if (fin) return; fin = 1; m = 100; E.style.setProperty('--p', 1); n.textContent = '100%'; t.textContent = '¡A jugar!'; setTimeout(() => { E.classList.add('fuera'); setTimeout(() => { I.forEach(clearInterval); E.remove(); }, 500); }, 240); } };
   window.addEventListener('error', e => { const s = e.target; if (s && s.tagName === 'SCRIPT' && s.src && !/cine3d/.test(s.src)) C.mal(); }, true);
   return C;
 })();
@@ -2752,7 +2752,7 @@ html.srw #modal .md{width:min(760px,100%)}html.srw #modal .md.wide{width:min(106
 
 
 
-<script>window.KDV="a756443ff5";(function(){var U="juego.js?v="+KDV,N=3358479,C=window.CARGA;function pon(){var s=document.createElement("script");s.src=U;document.body.appendChild(s)}if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.ReadableStream)return pon();if(C){C.real();C.a(4,"Bajando el juego…")}fetch(U).then(function(r){if(!r.ok||!r.body)throw 0;var g=r.body.getReader(),n=0;return g.read().then(function f(x){if(x.done)return;n+=x.value.length;if(C)C.a(4+Math.min(1,n/N)*58);return g.read().then(f)})}).then(function(){if(C)C.a(64,"Armando los planteles…");try{if(!(navigator.connection&&navigator.connection.saveData))fetch("cine3d.js?v="+KDV).catch(function(){})}catch(e){}setTimeout(pon,30)}).catch(pon)})()</script>
+<script>window.KDV="444337e1bb";(function(){var U="juego.js?v="+KDV,N=3358479,C=window.CARGA;function pon(){var s=document.createElement("script");s.src=U;document.body.appendChild(s)}if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.ReadableStream)return pon();if(C){C.real();C.a(4,"Bajando el juego…")}fetch(U).then(function(r){if(!r.ok||!r.body)throw 0;var g=r.body.getReader(),n=0;return g.read().then(function f(x){if(x.done)return;n+=x.value.length;if(C)C.a(4+Math.min(1,n/N)*58);return g.read().then(f)})}).then(function(){if(C)C.a(64,"Armando los planteles…");try{if(!(navigator.connection&&navigator.connection.saveData))fetch("cine3d.js?v="+KDV).catch(function(){})}catch(e){}setTimeout(pon,30)}).catch(pon)})()</script>
 <script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>
