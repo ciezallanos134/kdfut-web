@@ -7,3 +7,13 @@
   Cache-Control: no-cache
 /sw.js
   Cache-Control: no-cache
+/juego.js
+  Cache-Control: public, max-age=31536000, immutable
+/cine3d.js
+  Cache-Control: public, max-age=31536000, immutable
+/voz/*
+  Cache-Control: public, max-age=604800
+/cine/*
+  Cache-Control: public, max-age=604800
+/musica/*
+  Cache-Control: public, max-age=604800
