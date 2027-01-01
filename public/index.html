@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<link rel="preload" href="juego.js?v=a1e73c5f0f" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="juego.js?v=442db791cb" as="fetch" crossorigin="anonymous">
 <!-- KdFut © 2026. Todos los derechos reservados. Prohibido copiar, modificar o redistribuir este juego sin permiso por escrito. -->
 <meta name="pdt-publica" content="1">
 <meta charset="utf-8">
@@ -520,7 +520,7 @@ html.msua .hcr,html.msua .hflash{animation:none}
 <script>
 window.CARGA = (() => {
   const E = document.getElementById('carga'), q = s => E.querySelector(s), n = q('.cn'), t = q('.ct'), d = q('.cd'), b = q('button'), T0 = Date.now(); let m = 2, fin = 0, real = 0, modo = '';
-  const T = ['Con las flechas ← y → del teclado pasas de una parte a otra en cada sección.', 'Cambiar mucho la formación baja la familiaridad del equipo.', 'En 🎨 Diseño cambias los colores, las camisetas y el tamaño del juego.', 'Clic derecho sobre un jugador abre un menú rápido. En el celular, mantenlo presionado.', 'En el modo Jugador, tu familia y tus amigos también cambian cómo rindes.', 'Tu partida se guarda sola en este navegador.', 'Con ADELANTAR simulas varias semanas de una sola vez.', 'Cumple un desafío en tu primera temporada y ganas el logro «Retador».', 'Puedes dirigir en 32 ligas de 21 países, desde Perú hasta Turquía.']; let i = Math.floor(Math.random() * T.length);
+  const T = ['Con las flechas ← y → del teclado pasas de una parte a otra en cada sección.', 'Cambiar mucho la formación baja la familiaridad del equipo.', 'En 🎨 Diseño cambias los colores, las camisetas y el tamaño del juego.', 'Clic derecho sobre un jugador abre un menú rápido. En el celular, mantenlo presionado.', 'En el modo Jugador, tu familia y tus amigos también cambian cómo rindes.', 'Tu partida se guarda sola en este navegador.', 'Con ADELANTAR simulas varias semanas de una sola vez.', 'Cumple un desafío en tu primera temporada y ganas el logro «Retador».', 'Puedes dirigir en 93 ligas de 75 países, desde Perú hasta Japón.']; let i = Math.floor(Math.random() * T.length);
   const tip = () => { d.textContent = T[i++ % T.length]; }, pon = v => { if (v > m) { m = Math.min(100, v); E.style.setProperty('--p', m / 100); n.textContent = Math.round(m) + '%'; } }; tip();
   const I = [setInterval(tip, 4200), setInterval(() => { if (!real && m < 60) pon(m + (60 - m) * .02); }, 60)];
   b.onclick = () => { if (modo === 'mal') location.reload(); else C.listo(); };
@@ -2674,6 +2674,8 @@ html.mred .rds,html.mred .rdb,html.mred .rdb:before,html.mred .rdx .coini,html.m
 .contp button:hover{border-color:#ffffff40;background:#ffffff10}.contp button.on{background:#f2f3f5;color:#15161b;border-color:#f2f3f5}
 .contp b{display:block;font-size:13.5px;line-height:1.15;overflow-wrap:anywhere}.contp small{display:block;font-size:11px;color:var(--mu);line-height:1.2;margin-top:2px}.contp button.on small{color:#4c515c}.contp .nl i{opacity:.75}
 .contp.mini{display:flex;flex-wrap:wrap;gap:6px}.contp.mini button{padding:6px 10px;border-radius:999px;gap:6px}.contp.mini i{font-size:15px}.contp.mini small{display:none}.contp.mini b{font-size:13px;white-space:nowrap}
+.contp .cpmas{justify-content:center;border-style:dashed;border-color:#4aa3ff88;background:#4aa3ff14}.contp .cpmas b{color:#9fd0ff}.contp.mini .cpmas{flex:none}
+.hzbus{margin:0 0 10px}.hzbus input{width:100%;height:46px;font-size:16px;border-radius:12px}.hzres:empty{display:none}.hzres .hzbn{margin:0 0 8px!important}.hznew .hzr>.hzres:not(:empty){flex:1 1 0;min-height:0;display:flex;flex-direction:column}
 .contn{margin:0 0 6px!important}.contsoon{margin:0 0 6px}.contcl{display:flex;flex-wrap:wrap;gap:6px}.contcl span{display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 6px;border:1px solid var(--ln);border-radius:999px;background:#ffffff08}.contcl small{font-size:12px}
 h3+.contb,div+.contb{margin-top:4px}
 .jwiz .contb{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.jwiz .contb button{grid-column:span 2}.jwiz .contb button:nth-child(4),.jwiz .contb button:nth-child(5){grid-column:span 3}
@@ -2817,7 +2819,8 @@ html.srw #modal .md{width:min(760px,100%)}html.srw #modal .md.wide{width:min(106
 
 
 
-<script>window.KDV="a1e73c5f0f";(function(){var U="juego.js?v="+KDV,N=3435206,C=window.CARGA;function pon(){var s=document.createElement("script");s.src=U;document.body.appendChild(s)}if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.ReadableStream)return pon();if(C){C.real();C.a(4,"Bajando el juego…")}fetch(U).then(function(r){if(!r.ok||!r.body)throw 0;var g=r.body.getReader(),n=0;return g.read().then(function f(x){if(x.done)return;n+=x.value.length;if(C)C.a(4+Math.min(1,n/N)*58);return g.read().then(f)})}).then(function(){if(C)C.a(64,"Armando los planteles…");try{if(!(navigator.connection&&navigator.connection.saveData))fetch("cine3d.js?v="+KDV).catch(function(){})}catch(e){}setTimeout(pon,30)}).catch(pon)})()</script>
+
+<script>window.KDV="442db791cb";(function(){var U="juego.js?v="+KDV,N=3660184,C=window.CARGA;function pon(){var s=document.createElement("script");s.src=U;document.body.appendChild(s)}if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.ReadableStream)return pon();if(C){C.real();C.a(4,"Bajando el juego…")}fetch(U).then(function(r){if(!r.ok||!r.body)throw 0;var g=r.body.getReader(),n=0;return g.read().then(function f(x){if(x.done)return;n+=x.value.length;if(C)C.a(4+Math.min(1,n/N)*58);return g.read().then(f)})}).then(function(){if(C)C.a(64,"Armando los planteles…");try{if(!(navigator.connection&&navigator.connection.saveData))fetch("cine3d.js?v="+KDV).catch(function(){})}catch(e){}setTimeout(pon,30)}).catch(pon)})()</script>
 <script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>
